@@ -17,6 +17,41 @@ describe("user functions", () => {
     });
   });
 
+  it("should return the exact user object", () => {
+    const newUser = createUser({
+      avatar: "somepic.jpeg",
+      email: "email@example.com",
+      name: "UserOne",
+    });
+
+    expect(newUser).toEqual({
+      avatar: "somepic.jpeg",
+      email: "email@example.com",
+      name: "UserOne",
+    });
+  });
+
+  it("should have the expected name and email properties", () => {
+    const newUser = createUser({
+      avatar: "somepic.jpeg",
+      email: "email@example.com",
+      name: "UserOne",
+    });
+
+    expect(newUser).toHaveProperty("name", "UserOne");
+    expect(newUser).toHaveProperty("email", "email@example.com");
+  });
+
+  it("should contain '@' in the user email", () => {
+    const newUser = createUser({
+      avatar: "somepic.jpeg",
+      email: "email@example.com",
+      name: "UserOne",
+    });
+
+    expect(newUser.email).toContain("@");
+  });
+
   it("should throw an error when email is undefined", () => {
     const userData = {
       avatar: "somepic.jpeg",
