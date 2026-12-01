@@ -1,16 +1,13 @@
 {
   "name": "tdd-course",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "vitest"
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
+    "typescript": "^5.x.x",
     "vitest": "^5.1.2"
   }
 }
