@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { createUser } from "../src/user";
-import { ERROR_MESSAGES } from "../src/assets/error-messages";
+import { createUser } from "../src/user.js";
+import { ERROR_MESSAGES } from "../src/assets/error-messages.js";
 
 describe("user functions", () => {
   it("should return a user with the right shape", () => {
@@ -24,6 +24,6 @@ describe("user functions", () => {
       name: "UserOne",
     };
 
-    expect(() => createUser(userData)).toThrow(ERROR_MESSAGES.INVALID_TYPE);
+    expect(() => createUser(userData)).toThrow(ERROR_MESSAGES.emailError);
   });
 });
