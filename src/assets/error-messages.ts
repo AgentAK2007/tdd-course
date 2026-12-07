@@ -3,4 +3,5 @@ export const ERROR_MESSAGES: Record<string, string> = {
   emptyNameError: "Name cannot be empty",
   connectionError: "Failed to connect",
   emailError: "Email is invalid",
+  postTitleError: "Post title must be a non-empty string",
 };
